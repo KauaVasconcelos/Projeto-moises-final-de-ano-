@@ -96,6 +96,7 @@ if (formLogin) {
         if (email === "moises" && senha === "adm123") {
             localStorage.setItem("usuarioLogado", "moises");
             localStorage.setItem("tipoUsuario", "admin");
+            window.alert('Bem-vindo, administrador.')
             window.location.href = "index.html";
             return;
         }
@@ -192,6 +193,7 @@ for (var j = 0; j < botoesInscricao.length; j++) {
 // Verificar se quem entrou no site e o administrador
 function ehAdministrador() {
     return localStorage.getItem("tipoUsuario") === "admin" && localStorage.getItem("usuarioLogado") === "moises";
+    
 }
 
 // Criar os controles de cadastro, edicao e exclusao
