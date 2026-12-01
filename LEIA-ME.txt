@@ -1,0 +1,24 @@
+ETEC SOCIAL - VERSÃO ORGANIZADA
+
+1. Abra a pasta no Visual Studio Code.
+2. Mantenha os arquivos de imagem na mesma pasta dos HTMLs, usando exatamente os nomes que aparecem nos códigos.
+3. Abra index.html pelo Live Server ou pelo navegador.
+4. Para testar o cadastro, crie uma conta e depois entre pela página Login.
+5. Os dados ficam salvos no localStorage do navegador. Se limpar os dados do navegador, eles serão apagados.
+
+IMPORTANTE:
+Este é um projeto escolar demonstrativo. O login guarda a senha no navegador e NÃO é seguro para uso real.
+Para um sistema real seria necessário um servidor, banco de dados e armazenamento seguro de senhas.
+
+ARQUIVOS:
+HTML: index, aep, cadastroAEP, atividades_ext, passeios, criarconta, login e meuperfil.
+CSS: nav, style, footer, aep, aec, passeios e formularios.
+JavaScript: script.js.
+
+As imagens não foram incluídas porque não foram enviadas como arquivos separados. Coloque suas imagens na pasta principal e mantenha os nomes usados no HTML.
+
+
+ADMINISTRADOR - PASSEIOS E ATIVIDADES
+Para entrar como administrador, abra Login e informe usuário: moises e senha: adm123.
+O administrador pode cadastrar, editar e excluir passeios e atividades. Usuários comuns apenas visualizam os registros.
+Observação: este projeto usa localStorage e JavaScript no navegador para fins escolares. Não é um sistema seguro para publicar na internet, pois a senha e as permissões podem ser vistas ou alteradas no navegador.

@@ -1,0 +1,40 @@
+.custom-navbar {
+    background-color: #12345e;
+    padding: 10px 25px;
+}
+.minha-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.custom-navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.custom-navbar a {
+    color: aliceblue;
+    text-decoration: none;
+}
+.custom-navbar a:hover {
+    color: #9fc7ff;
+}
+.logo {
+    object-fit: contain;
+}
+#fotoMenu {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+@media (max-width: 800px) {
+    .minha-navbar { flex-direction: column; }
+    .custom-navbar ul { gap: 12px; }
+}

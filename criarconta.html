@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta - ETEC Social</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="logo2.webp" type="image/x-icon">
+    <link rel="stylesheet" href="CSS/nav.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/footer.css">
+    <link rel="stylesheet" href="CSS/formularios.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="custom-navbar">
+    <nav class="navbar minha-navbar">
+        <a href="index.html"><img src="logo.webp" class="logo" alt="ETEC Social" width="120" height="50"></a>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="aep.html">Achados e Perdidos</a></li>
+            <li><a href="atividades_ext.html">Atividades Extracurriculares</a></li>
+            <li><a href="passeios.html">Passeios Acadêmicos</a></li>
+            <li><a href="meuperfil.html">Meu Perfil</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="meuperfil.html"><img src="PerfilPlaceholder.png" id="fotoMenu" alt="Abrir perfil"></a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="formulario-pagina">
+    <form class="form-box" id="formConta">
+        <h1>Criar conta</h1>
+        <div class="campo">
+            <label for="NomeCompl">Nome completo:</label>
+            <input type="text" id="NomeCompl" required>
+        </div>
+        <div class="campo">
+            <label for="emailInst">E-mail institucional:</label>
+            <input type="email" id="emailInst" placeholder="nome.sobrenome@aluno.cps.sp.gov.br" required>
+        </div>
+        <div class="campo">
+            <label for="senhaConta">Senha:</label>
+            <input type="password" id="senhaConta" minlength="4" required>
+        </div>
+        <button type="submit" class="meu-btn">Criar conta</button>
+        <p id="mensagemConta" class="mensagem"></p>
+        <p>Já tem uma conta? <a href="login.html">Fazer login</a></p>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 ETEC Social - Todos os direitos reservados</p>
+    <p>Contato: contato.cps.etecsocial@gmail.com</p>
+    <p>Desenvolvido por: Enzo Herrique, Gustavo Gomes, Kauã Vasconcelos, Lavínia de Carvalho e Leonardo Sinoble.</p>
+</footer>
+</body>
+</html>

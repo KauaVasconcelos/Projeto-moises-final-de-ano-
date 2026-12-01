@@ -1,0 +1,164 @@
+.titulo-pagina h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.titulo-pagina p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.clubes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+    margin: 25px auto;
+}
+
+.clube {
+    display: flex;
+    flex-direction: column;
+    width: 280px;
+    padding: 20px;
+    border: 1px solid #294a7c;
+    border-radius: 12px;
+    background-color: #162947;
+    color: aliceblue;
+    text-align: center;
+}
+
+.clube img {
+    width: 100%;
+    height: 170px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.clube h2 {
+    min-height: 52px;
+    margin: 14px 0 8px;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.clube p {
+    margin: 8px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.meu-btn {
+    display: inline-block;
+    min-width: 110px;
+    padding: 9px 15px;
+    border: 1px solid #4778bd;
+    border-radius: 7px;
+    background-color: #1f477b;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.meu-btn:hover {
+    background-color: #2d65a8;
+    color: white;
+}
+
+.btn-inscricao {
+    margin-top: auto;
+    align-self: center;
+}
+
+.botoes-crud {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.btn-excluir {
+    border-color: #a94b57;
+    background-color: #873b45;
+}
+
+.btn-excluir:hover {
+    background-color: #a94b57;
+}
+
+.crud-admin {
+    width: 100%;
+    max-width: 850px;
+    margin: 28px auto;
+    padding: 22px;
+    border: 1px solid #294a7c;
+    border-radius: 12px;
+    background-color: #162947;
+    color: aliceblue;
+}
+
+.crud-admin h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.crud-admin p,
+.aviso-admin {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.crud-admin form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.crud-admin input,
+.crud-admin textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #8298b7;
+    border-radius: 7px;
+    background-color: #f7f9fc;
+    color: #17243a;
+    font: inherit;
+}
+
+.crud-admin form button {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+
+.aviso-admin {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.fim-pagina {
+    margin: 35px 0 15px;
+    text-align: center;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .titulo-pagina h1 {
+        font-size: 26px;
+    }
+
+    .clube {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .crud-admin {
+        padding: 18px;
+    }
+}
