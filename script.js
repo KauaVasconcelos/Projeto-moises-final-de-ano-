@@ -1,9 +1,17 @@
-// Cadastro de item no Achados e Perdidos
+
 var formAEP = document.getElementById("formAEP");
 
 if (formAEP) {
     formAEP.addEventListener("submit", function(event) {
         event.preventDefault();
+
+        var usuario = localStorage.getItem("usuarioLogado");
+        var tipoUsuario = localStorage.getItem("tipoUsuario");
+
+        if (!usuario || !tipoUsuario) {
+            document.getElementById("mensagemAEP").textContent = "Faça login para cadastrar um item.";
+            return;
+        }
 
         var nome = document.getElementById("nomeItem").value.trim();
         var arquivo = document.getElementById("btnImgAEP").files[0];
@@ -17,21 +25,42 @@ if (formAEP) {
 
         leitor.onload = function() {
             var itens = JSON.parse(localStorage.getItem("itensAEP")) || [];
-            itens.push({ nome: nome, imagem: leitor.result });
+            itens.push({
+                nome: nome,
+                imagem: leitor.result,
+                dono: usuario
+            });
             localStorage.setItem("itensAEP", JSON.stringify(itens));
             document.getElementById("mensagemAEP").textContent = "Item cadastrado com sucesso!";
             formAEP.reset();
+            window.location.href = "aep.html";
         };
 
         leitor.readAsDataURL(arquivo);
     });
 }
 
-// Mostrar itens cadastrados na página de Achados e Perdidos
+
 var listaItens = document.getElementById("listaItens");
 
 if (listaItens) {
     var itensSalvos = JSON.parse(localStorage.getItem("itensAEP")) || [];
+
+   
+    if (itensSalvos.length === 0) {
+        itensSalvos = [
+            { nome: "Bolsa", imagem: "bolsa.jpg", dono: "ETEC" },
+            { nome: "Casaco", imagem: "casaco.webp", dono: "ETEC" },
+            { nome: "Garrafa de água", imagem: "garrafaAgua.webp", dono: "ETEC" },
+            { nome: "Lápis, borracha e caderninho", imagem: "artigos-de-papelaria-na-tabela-45427866.webp", dono: "ETEC" }
+        ];
+        localStorage.setItem("itensAEP", JSON.stringify(itensSalvos));
+    }
+
+    var usuarioAtual = localStorage.getItem("usuarioLogado");
+    var administrador = localStorage.getItem("tipoUsuario") === "admin" && usuarioAtual === "moises";
+
+    listaItens.innerHTML = "";
 
     for (var i = 0; i < itensSalvos.length; i++) {
         var novoCard = document.createElement("div");
@@ -46,11 +75,56 @@ if (listaItens) {
 
         novoCard.appendChild(imagem);
         novoCard.appendChild(nomeItem);
+
+     
+        if (usuarioAtual && (administrador || itensSalvos[i].dono === usuarioAtual)) {
+            var botoesItem = document.createElement("div");
+            botoesItem.className = "botoes-crud";
+
+            var editarItem = document.createElement("button");
+            editarItem.type = "button";
+            editarItem.className = "meu-btn btn-editar";
+            editarItem.textContent = "Editar";
+            editarItem.setAttribute("data-indice", i);
+
+            editarItem.addEventListener("click", function() {
+                var indice = Number(this.getAttribute("data-indice"));
+                var novoNome = prompt("Digite o novo nome do item:", itensSalvos[indice].nome);
+
+                if (novoNome === null || novoNome.trim() === "") {
+                    return;
+                }
+
+                itensSalvos[indice].nome = novoNome.trim();
+                localStorage.setItem("itensAEP", JSON.stringify(itensSalvos));
+                window.location.reload();
+            });
+
+            var excluirItem = document.createElement("button");
+            excluirItem.type = "button";
+            excluirItem.className = "meu-btn btn-excluir";
+            excluirItem.textContent = "Excluir";
+            excluirItem.setAttribute("data-indice", i);
+
+            excluirItem.addEventListener("click", function() {
+                var indice = Number(this.getAttribute("data-indice"));
+
+                if (confirm("Tem certeza que deseja excluir este item?")) {
+                    itensSalvos.splice(indice, 1);
+                    localStorage.setItem("itensAEP", JSON.stringify(itensSalvos));
+                    window.location.reload();
+                }
+            });
+
+            botoesItem.appendChild(editarItem);
+            botoesItem.appendChild(excluirItem);
+            novoCard.appendChild(botoesItem);
+        }
+
         listaItens.appendChild(novoCard);
     }
 }
 
-// Criar conta de demonstração
 var formConta = document.getElementById("formConta");
 
 if (formConta) {
@@ -81,7 +155,7 @@ if (formConta) {
     });
 }
 
-// Fazer login de demonstração
+
 var formLogin = document.getElementById("formLogin");
 
 if (formLogin) {
@@ -117,7 +191,7 @@ if (formLogin) {
     });
 }
 
-// Carregar e salvar perfil
+
 var formPerfil = document.getElementById("formPerfil");
 
 if (formPerfil) {
@@ -165,7 +239,7 @@ if (formPerfil) {
     });
 }
 
-// Inscrição simples nas atividades
+
 var botoesInscricao = document.getElementsByClassName("btn-inscricao");
 
 for (var j = 0; j < botoesInscricao.length; j++) {
@@ -190,13 +264,12 @@ for (var j = 0; j < botoesInscricao.length; j++) {
 }
 
 
-// Verificar se quem entrou no site e o administrador
+
 function ehAdministrador() {
     return localStorage.getItem("tipoUsuario") === "admin" && localStorage.getItem("usuarioLogado") === "moises";
-    
+
 }
 
-// Criar os controles de cadastro, edicao e exclusao
 function montarCrud(tipo) {
     var ehPasseio = tipo === "passeios";
     var area = document.getElementById(ehPasseio ? "areaAdminPasseios" : "areaAdminAtividades");

@@ -1,0 +1,31 @@
+Relatório de Participação
+
+Este relatório está sendo redigido por Lavínia Ghazzaoui, escolhida democraticamente pelo grupo como líder. No início do projeto, cada integrante escolheu a parte com a qual gostaria de trabalhar, sendo o trabalho dividido em três áreas: HTML, CSS e JavaScript.
+
+Kauã Vasconcelos e Enzo Henrique ficaram responsáveis pelo desenvolvimento e pela construção do HTML.
+
+Lavínia Ghazzaoui e Leonardo Sinoble ficaram responsáveis pelo desenvolvimento e pela construção do CSS.
+
+Gustavo Gomes ficou responsável pelo desenvolvimento e pela construção do JavaScript.
+
+Lavínia:
+
+Como líder, desempenhei meu papel de forma correta, organizando o grupo e mantendo tudo em ordem da melhor maneira possível. Foi difícil, pois o grupo não é muito comunicativo. Na hora de conversar sobre as questões do projeto, todos vinham falar comigo individualmente, em vez de se comunicarem no grupo geral do projeto. Em geral, acredito que consegui administrar bem o grupo, porém, não consegui lidar muito bem com a comunicação coletiva.
+
+Minha participação na construção do projeto foi bastante dedicada. Esforcei-me muito, mas não consegui alcançar 100% do resultado que desejava, pois ainda apresento certa dificuldade em CSS. Mesmo assim, tentei deixar o site da forma mais harmônica possível. Também precisei resolver problemas relacionados ao HTML, o que atrasou meu trabalho e fez com que eu não conseguisse focar exclusivamente no CSS, pois algumas partes estavam incompletas ou mal desenvolvidas, e precisei corrigi-las antes de dar continuidade ao meu trabalho.
+
+Leonardo:
+
+No início, ajudou a criar a identidade visual do site, contribuindo com ideias de cores e formatos. Porém, durante a execução do projeto, não auxiliou muito. Deu suas opiniões, mas, quando ficou responsável diretamente por uma parte do projeto, desenvolveu-a de forma despadronizada, deixando o site com uma aparência desleixada e mal elaborada. Apresenta dificuldades de comunicação e falta de senso crítico.
+
+Kauã Vasconcelos:
+
+Atrasou a entrega do HTML e utilizou uma biblioteca externa sem saber como utilizá-la, apresentando grande dificuldade em sua manipulação. Demonstra falta de senso crítico, porém, realizou sua parte no HTML e resolveu alguns dos problemas encontrados. Em geral, teve um desempenho mediano: desenvolveu partes do HTML e entregou o que foi solicitado, embora alguns trechos apresentassem erros e outros não.
+
+Enzo Henrique:
+
+No início, também atrasou a entrega do HTML. Apresentou grande dificuldade de comunicação e organização. Seus códigos eram muito complicados de entender, sem tabulação e sem organização adequada. Além disso, as imagens ficaram desorganizadas na pasta do projeto. O que foi solicitado foi realizado, embora alguns erros tenham precisado ser corrigidos posteriormente por Kauã. Teve um desempenho mediano: o trabalho foi confuso, porém, foi entregue dentro do prazo.
+
+Gustavo Gomes:
+
+Realizou seu trabalho de forma esforçada e demonstrou bastante dedicação para aprender aquilo que ainda não sabia. Apresentou dificuldades de comunicação com o grupo, assim como os demais integrantes, mas conseguiu se comunicar bem comigo. Demonstrou senso crítico, e tudo o que foi solicitado foi realizado de forma rápida e eficaz, com qualidade e organização.
